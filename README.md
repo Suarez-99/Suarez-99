@@ -28,11 +28,12 @@ Técnico Superior en Programación con casi 2 años de experiencia en desarrollo
 
 | Proyecto | Qué es | Tecnologías | Links |
 | --- | --- | --- | --- |
-| **Liga de Pádel** | Ranking y carga de partidos con arquitectura MVC propia | PHP, MySQL, PDO | [Código](https://github.com/Suarez-99/Padel-League) |
 | **C&M Seguridad** | Sitio para empresa de seguridad (cliente real) | PHP, HTML, CSS | [Sitio](https://suarez-99.github.io/C-M-Seguridad/) · [Código](https://github.com/Suarez-99/C-M-Seguridad) |
 | **Suárez Muebles a Medida** | Sitio para carpintería con galería y pedido de presupuesto | HTML, CSS, JS | [Sitio](https://suarez-99.github.io/Carpinteria-Suarez/) · [Código](https://github.com/Suarez-99/Carpinteria-Suarez) |
 | **Fenix Details** | Sitio para servicio de detailing con reservas por WhatsApp | HTML, CSS, JS | [Sitio](https://suarez-99.github.io/FENIX-DETAILS/) · [Código](https://github.com/Suarez-99/FENIX-DETAILS) |
 | **ABVA – Tienda de Mate** | E-commerce con catálogo y carrito de compras | JavaScript | [Sitio](https://suarez-99.github.io/ABVA---Tenda-de-mate/) · [Código](https://github.com/Suarez-99/ABVA---Tenda-de-mate) |
+| **Juego de Quiz** | Juego de preguntas y respuestas con puntuación en tiempo real | JavaScript | [Jugar](https://suarez-99.github.io/Juego-de-Quiz/) · [Código](https://github.com/Suarez-99/Juego-de-Quiz) |
+| **Ta-Te-Ti** | Ta-te-ti para dos jugadores con detección de ganador y modo oscuro | JavaScript | [Jugar](https://suarez-99.github.io/TA-TE-TI/) · [Código](https://github.com/Suarez-99/TA-TE-TI) |
 
 ---
 
